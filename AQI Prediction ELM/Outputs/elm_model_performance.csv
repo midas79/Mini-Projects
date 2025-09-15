@@ -1,0 +1,2 @@
+Model,Accuracy,MSE,R_squared,Hidden_Neurons,Activation
+ELM,0.9054054054054054,0.0945945945945946,0.5185873605947957,100,relu

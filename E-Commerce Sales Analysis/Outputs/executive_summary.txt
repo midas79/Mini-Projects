@@ -1,0 +1,33 @@
+E-COMMERCE SALES ANALYSIS - EXECUTIVE SUMMARY
+
+ANALYSIS PERIOD: 2010-12-01 to 2011-12-09
+
+KEY METRICS:
+- Total Revenue: $8,911,407.90
+- Total Orders: 18,532
+- Total Customers: 4,338
+- Average Order Value: $480.87
+
+TOP PERFORMERS:
+- Best Month: November 2011
+- Best Day: Thursday
+- Peak Hour: 12:00
+- Top Product: PAPER CRAFT , LITTLE BIRDIE
+
+KEY INSIGHTS:
+1. Top 10 products generate 9.9% of revenue
+2. Top 10 customers contribute 17.3% of revenue
+3. Clear seasonal pattern with November peak
+4. Thursday consistently shows highest sales
+
+RECOMMENDATIONS:
+1. Focus marketing on Thursdays and 12:00 peak hour
+2. Create loyalty program for top customers
+3. Increase inventory for bestselling products
+4. Plan seasonal campaigns around November
+
+GROWTH POTENTIAL:
+- Projected revenue increase: $1,336,711.19 (+15%)
+
+Analysis by: Dionisius Surya Jaya
+Date: 2025-09-16
